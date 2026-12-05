@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 — 2026-12-05
+
+### Improved
+
+- The Routes tab now comes before History in the sidebar. Routes is ⌘3 and History is ⌘4.
+
+### Fixed
+
+- Teleporting a device to a dropped pin no longer shows both pins at the same spot for a moment.
+
 ## 0.1.0 — 2026-12-05
 
 ### New
