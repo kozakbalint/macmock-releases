@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0 — 2026-12-06
+
+### Improved
+
+- Make a group row's Teleport an icon button
+- List only ready devices in Teleport targets
+- Give callouts an editable Teleport targets list
+
+### Fixed
+
+- Keep a callout list's scroll when a row's Teleport targets open
+- Keep a disabled callout button's reason up while the pointer is on it
+- Grow callouts upward and keep scrolled rows clear
+
 ## 0.2.0 — 2026-12-05
 
 ### Improved
