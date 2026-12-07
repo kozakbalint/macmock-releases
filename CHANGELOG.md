@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 — 2026-12-07
+
+### Fixed
+
+- Show a hover card only when its row's window is key
+
 ## 0.3.0 — 2026-12-06
 
 ### Improved
