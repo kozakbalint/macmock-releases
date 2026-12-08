@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Install and update help
+    url: https://github.com/kozakbalint/macmock-releases#install
+    about: Read the install guide if MacMock won't install, open, or update.
