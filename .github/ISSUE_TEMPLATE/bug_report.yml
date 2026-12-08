@@ -1,0 +1,84 @@
+name: Bug report
+description: Something in MacMock doesn't work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Check the [open issues](https://github.com/kozakbalint/macmock-releases/issues) first, and add to an existing one if it's the same problem.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen instead.
+      placeholder: When I teleport my iPhone 17 simulator to a saved location, the simulator's map doesn't move.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The steps that make the problem happen.
+      placeholder: |
+        1. Boot an iOS Simulator
+        2. Open MacMock and select the simulator
+        3. Click Teleport on a saved location
+        4. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: device-type
+    attributes:
+      label: Device type
+      description: Which kind of device were you mocking?
+      multiple: true
+      options:
+        - iOS Simulator
+        - Physical iOS device
+        - Android emulator
+        - Not device-specific
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+    validations:
+      required: true
+  - type: input
+    id: macmock-version
+    attributes:
+      label: MacMock version
+      description: In MacMock, choose MacMock > About MacMock.
+      placeholder: 0.3.1 (4)
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Choose Apple menu > About This Mac.
+      placeholder: macOS 26.2
+    validations:
+      required: true
+  - type: input
+    id: device-details
+    attributes:
+      label: Device and OS version
+      description: The device you were mocking and its OS version, plus your Xcode version for iOS.
+      placeholder: iPhone 17 simulator, iOS 26.1, Xcode 26.1
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or recordings
+      description: Drag files here. A screen recording helps most for map and timing problems.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Did it start after an update? Does restarting MacMock or the device fix it?
