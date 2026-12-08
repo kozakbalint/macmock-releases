@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an idea or improvement for MacMock
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task or problem, not only the solution. What's hard or slow today?
+      placeholder: I test the same delivery route on three simulators, and I have to start it on each one separately.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like MacMock to do?
+      placeholder: Let me start one route on several devices at once.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you work around it now?
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Mockups, screenshots, or links to similar tools.
